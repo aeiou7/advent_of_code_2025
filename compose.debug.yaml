@@ -1,0 +1,6 @@
+services:
+  cppdocker:
+    image: cppdocker
+    build:
+      context: .
+      dockerfile: ./Dockerfile
